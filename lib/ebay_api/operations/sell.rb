@@ -9,5 +9,6 @@ class EbayAPI
     require_relative "sell/inventory"
     require_relative "sell/marketing"
     require_relative "sell/metadata"
+    require_relative "sell/stores"
   end
 end

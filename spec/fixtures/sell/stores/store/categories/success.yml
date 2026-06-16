@@ -1,0 +1,24 @@
+---
+storeCategories:
+  - categoryId: "1"
+    categoryName: "Electronics"
+    level: 1
+    order: 1
+    childrenCategories:
+      - categoryId: "10"
+        categoryName: "Phones"
+        level: 2
+        order: 1
+        childrenCategories:
+          - categoryId: "100"
+            categoryName: "Accessories"
+            level: 3
+            order: 1
+      - categoryId: "11"
+        categoryName: "Laptops"
+        level: 2
+        order: 2
+  - categoryId: "2"
+    categoryName: "Clothing"
+    level: 1
+    order: 2
